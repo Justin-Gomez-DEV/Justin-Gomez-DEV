@@ -9,7 +9,6 @@
 
 ## 🚀 About Me
 
-- 
 - Learning **Python**
 - Building Python based projects
 - Contact: **justin.gomez.dev@gmail.com**
