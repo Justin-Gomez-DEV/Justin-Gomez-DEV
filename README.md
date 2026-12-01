@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hello, I'm Justin Gomez</h1>
-<h3 align="center">Java Developer</h3>
+<h3 align="center"></h3>
 
 <p align="center">
   Building projects to learn
@@ -19,8 +19,8 @@
 
 ## 🌱 Current Project
 
-### Learning Java
-To better learn and understand the programming language called Java 
+### Learning Python
+I want to start my programming journey with python to get used to problem solving and more
 
 ---
 
@@ -28,12 +28,12 @@ To better learn and understand the programming language called Java
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=java" />
+  <img src="https://skillicons.dev/icons?i=python" />
 </p>
 
 ### Tools & Frameworks
 <p>
-  <img src="https://skillicons.dev/icons?i=idea,git,github" />
+  <img src="https://skillicons.dev/icons?i=vsc,git,github" />
 </p>
 
 ---
