@@ -10,9 +10,8 @@
 ## 🚀 About Me
 
 - 
-- Learning **Java**
-- Specialising in **Java**
-- Building Java based projects
+- Learning **Python**
+- Building Python based projects
 - Contact: **justin.gomez.dev@gmail.com**
 
 ---
@@ -28,12 +27,12 @@ I want to start my programming journey with python to get used to problem solvin
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://skillicons.dev/icons?i=python&theme=github_dark" />
 </p>
 
 ### Tools & Frameworks
 <p>
-  <img src="https://skillicons.dev/icons?i=vsc,git,github" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=github_dark" />
 </p>
 
 ---
