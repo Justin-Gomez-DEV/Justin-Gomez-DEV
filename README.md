@@ -27,12 +27,12 @@ I want to start my programming journey with python to get used to problem solvin
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python&theme=github_dark" />
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" />
 </p>
 
 ### Tools & Frameworks
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=github_dark" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
 </p>
 
 ---
